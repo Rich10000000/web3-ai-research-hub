@@ -1,0 +1,114 @@
+Understanding Web3 Infrastructure
+
+Introduction
+
+Web3 is built on a collection of technologies that allow applications to operate on decentralized networks rather than relying entirely on centralized infrastructure.
+
+Behind every decentralized application is an infrastructure layer responsible for processing transactions, storing data, communicating with blockchain networks, and connecting users to on-chain services.
+
+This guide explores the major components that make Web3 applications possible.
+
+1. Blockchain Networks
+
+A blockchain network is a distributed system where participants maintain and verify a shared record of transactions.
+
+Different networks have different approaches to scalability, security, transaction costs, and decentralization.
+
+Examples include:
+
+- Ethereum
+- Solana
+- Avalanche
+- BNB Chain
+- Polygon
+
+Each network provides an environment where developers can build decentralized applications.
+
+2. Nodes and RPC Providers
+
+Nodes are computers that participate in a blockchain network by maintaining data, validating information, or serving network requests.
+
+Applications often communicate with blockchain nodes through Remote Procedure Call (RPC) interfaces.
+
+RPC providers make it easier for developers to access blockchain data and submit transactions without operating their own infrastructure.
+
+Examples include Alchemy, Infura, and QuickNode.
+
+3. Smart Contracts
+
+Smart contracts are programs deployed on blockchain networks.
+
+They execute predefined instructions when their conditions are met.
+
+They power many Web3 applications, including:
+
+- Decentralized exchanges.
+- Lending and borrowing protocols.
+- NFT marketplaces.
+- Token management systems.
+- Decentralized autonomous organizations.
+
+Smart contracts reduce the need for traditional intermediaries, although their security depends on correct implementation and testing.
+
+4. Blockchain Indexing
+
+Blockchain data can be difficult to query directly, especially when applications need historical transactions or complex information.
+
+Indexing services organize blockchain data into formats that are easier to search and analyze.
+
+They help developers build dashboards, analytics platforms, portfolio trackers, and blockchain explorers.
+
+The Graph is an example of an indexing protocol.
+
+5. Oracles
+
+Blockchains cannot independently access information from external systems.
+
+Oracles help bridge this gap by supplying external data to smart contracts.
+
+Common use cases include:
+
+- Cryptocurrency price feeds.
+- Financial market information.
+- Weather data.
+- Real-world event information.
+
+Chainlink is a widely used oracle network.
+
+6. Data Availability and Storage
+
+Decentralized applications often require ways to store and retrieve information beyond what is practical directly on a blockchain.
+
+Different technologies address different storage requirements.
+
+Examples include:
+
+- IPFS for distributed content addressing and retrieval.
+- Arweave for persistent data storage.
+- Filecoin for decentralized storage markets.
+
+These systems help applications manage data outside conventional centralized databases.
+
+7. Why Web3 Infrastructure Matters
+
+A decentralized application is only as reliable as the infrastructure supporting it.
+
+Blockchain networks provide execution environments, nodes enable communication, smart contracts handle application logic, and indexing and oracle services provide access to useful information.
+
+Together, these components form the foundation of the Web3 ecosystem.
+
+Further Reading
+
+- "Ethereum Developer Documentation" (https://ethereum.org/developers/)
+- "Solana Documentation" (https://solana.com/docs)
+- "The Graph Documentation" (https://thegraph.com/docs/)
+- "Chainlink Documentation" (https://docs.chain.link/)
+- "IPFS Documentation" (https://docs.ipfs.tech/)
+
+Conclusion
+
+Understanding Web3 infrastructure makes it easier to evaluate decentralized applications, explore blockchain ecosystems, and understand the technologies powering the next generation of internet applications.
+
+---
+
+Part of the Web3 & AI Research Hub, an independent educational initiative.
